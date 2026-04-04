@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <title>Dukaan</title>
+</head>
+<body>
+
+<h1>welcome to adi dukaan</h1>
+
+<div class="main">
+
+<!-- LEFT SIDE (PRODUCTS) -->
+<div class="products">
+
+    <div class="row1">
+        <div class="c1">
+            <div>salt</div>
+        $100
+            <div class="controls">
+                <button class="minus" onclick="minus(0)">-</button>
+                <div class="i" id="i0">0</div>
+                <button class="plus" onclick="plus(0)">+</button>
+            </div>
+        </div>
+
+        <div class="c1">
+            <div>sugar</div>
+            $50
+            <div class="controls">
+                <button class="minus" onclick="minus(1)">-</button>
+                <div class="i" id="i1">0</div>
+                <button class="plus" onclick="plus(1)">+</button>
+            </div>
+        </div>
+
+        <div class="c1">
+            <div>coffee</div>
+            $20
+            <div class="controls">
+                <button class="minus" onclick="minus(2)">-</button>
+                <div class="i" id="i2">0</div>
+                <button class="plus" onclick="plus(2)">+</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="row1">
+        <div class="c1">
+            <div>tea</div>
+            $30
+            <div class="controls">
+                <button class="minus" onclick="minus(3)">-</button>
+                <div class="i" id="i3">0</div>
+                <button class="plus" onclick="plus(3)">+</button>
+            </div>
+        </div>
+
+        <div class="c1">
+            <div>burger</div>
+            $200
+            <div class="controls">
+                <button class="minus" onclick="minus(4)">-</button>
+                <div class="i" id="i4">0</div>
+                <button class="plus" onclick="plus(4)">+</button>
+            </div>
+        </div>
+
+        <div class="c1">
+            <div>milk</div>
+            $50
+            <div class="controls">
+                <button class="minus" onclick="minus(5)">-</button>
+                <div class="i" id="i5">0</div>
+                <button class="plus" onclick="plus(5)">+</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="row1">
+        <div class="c1">
+            <div>cheese</div>
+            $90
+            <div class="controls">
+                <button class="minus" onclick="minus(6)">-</button>
+                <div class="i" id="i6">0</div>
+                <button class="plus" onclick="plus(6)">+</button>
+            </div>
+        </div>
+
+        <div class="c1">
+            <div>paneer</div>
+            $150
+            <div class="controls">
+                <button class="minus" onclick="minus(7)">-</button>
+                <div class="i" id="i7">0</div>
+                <button class="plus" onclick="plus(7)">+</button>
+            </div>
+        </div>
+
+        <div class="c1">
+            <div>samosa</div>
+            $500
+            <div class="controls">
+                <button class="minus" onclick="minus(8)">-</button>
+                <div class="i" id="i8">0</div>
+                <button class="plus" onclick="plus(8)">+</button>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<!-- RIGHT SIDE (CART) -->
+<div class="cart">
+    <h2>Your Cart</h2>
+    <div id="result"></div>
+    <div id="confirm" onclick="co()">Total Bill = $0</div>
+</div>
+```
+
+</div>
+<div id="popup" class="popup">
+    <p id="msg"></p>
+    <button onclick="closePopup()">OK</button>
+</div>
+
+<div onclick="del()" id="del" >
+    <button>delete</button>
+</div>
+<div onclick="show()" id="d" >
+    <button>History</button>
+</div>
+<div id="s">
+    <div class="popup-box">
+        Order History :
+        <p id="mes"> </p>
+        
+        <button onclick="closePopup()">OK</button>
+    </div>
+</div>
+<script src="script.js"></script>
+
+</body>
+</html>
